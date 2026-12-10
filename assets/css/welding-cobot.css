@@ -1339,8 +1339,7 @@
    isolation: isolate;
    overflow: hidden;
    padding: clamp(64px, 8vw, 58px) 0;
-   color: var(--faq-ink);
-   background-color: #f3f5f2;
+   color: var(--faq-ink); 
    background-image: linear-gradient(115deg, rgba(255, 255, 255, 0.74), transparent 58%), repeating-linear-gradient(0deg, transparent, transparent 47px, rgba(23, 33, 31, 0.025) 48px);
 }
 
